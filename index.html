@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>Такт · Личный планировщик</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><nav><strong><i>✓</i> Такт</strong><span>Личный планировщик</span>
+<button id="history">История</button><button id="export">Скачать</button></nav></header>
+<main><section class="top"><div><div id="number"></div>
+<input aria-label="Цель спринта" id="goal" maxlength="65" placeholder="Задайте цель спринта"></div>
+<div class="meter"><div id="result"></div><progress max="100" value="0"></progress></div>
+<button id="close">Завершить спринт</button></section>
+<form><input aria-label="Название задачи" id="name" maxlength="100" placeholder="Название новой задачи" required>
+<label>Приоритет <select id="priority" aria-label="Приоритет"><option>Высокий</option><option selected>Средний</option><option>Низкий</option></select></label>
+<label>Баллы <select id="points" aria-label="Баллы"><option>1</option><option>2</option><option selected>3</option><option>5</option><option>8</option></select></label>
+<button class="primary">＋ Добавить задачу</button></form>
+<p id="alert" role="alert" hidden></p><div id="board"></div>
+<footer id="save">План сохраняется в этом браузере</footer>
+<dialog><button id="dismiss">Закрыть</button><h2>История спринтов</h2><div id="past"></div></dialog></main>
+<script src="model.js"></script><script src="app.js"></script></body></html>
